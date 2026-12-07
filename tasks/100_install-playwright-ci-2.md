@@ -6,26 +6,26 @@
 
 ## Objective
 
-Install the Playwright CI tools to facilitate end-to-end testing.
+Install Playwright for CI environment ensuring testing tools are available.
 
 ## Scope
 
-- CI setup for Playwright
+- CI testing environment setup
 - Relay data rule applies: read-only / diagnosis-only unless explicitly authorized in this task.
 
 ## Files to read
 
-- 51_install-playwright.md
-- 56_56-smoke-map-saved-investigation-results.md
+- `51_install-playwright.md`
+- `51_install-playwright-ci.md`
 
 ## Files expected to change
 
-- 62_install-playwright-ci.md
+- `51_install-playwright-ci.md`   
 
 ## Required behavior
 
-1. Review the requirements and dependencies for Playwright CI installation.
-2. Implement the Playwright CI setup as specified, ensuring compatibility with existing configurations.
+1. Review existing documentation regarding Playwright installation for CI.
+2. Verify that all necessary dependencies for Playwright are included and correctly set up.
 
 ## Hard stops (stop and ask — do not proceed)
 
@@ -40,11 +40,12 @@ This task is NOT authorized to perform any of the following. If the work appears
 
 ## Validation plan
 
-- Verify successful installation by running a sample test script with Playwright and ensuring it executes without errors.
+- Confirm existence of relevant CI configuration for Playwright.
+- Verify successful installation by running a test command that checks the Playwright setup.
 
 ## Rollback plan
 
-- Remove any configurations or files added during the installation if validation fails.
+- Revert any changes made to `51_install-playwright-ci.md` to restore previous state.
 
 ## Closeout required (Cursor writes this into results/)
 
