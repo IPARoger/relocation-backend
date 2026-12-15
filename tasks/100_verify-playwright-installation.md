@@ -6,17 +6,17 @@
 
 ## Objective
 
-Verify the installation of Playwright.
+Verify the installation of Playwright to ensure it is correctly set up for testing.
 
 ## Scope
 
-- Check the integration of Playwright with the current setup.
+- Validate installation readiness for Playwright in the current environment.
 - Relay data rule applies: read-only / diagnosis-only unless explicitly authorized in this task.
 
 ## Files to read
 
-- 51_install-playwright.md
-- 51_install-playwright.md
+- `51_install-playwright.md`
+- `51_install-playwright.md` (duplicate entry seems to indicate critical relevance)
 
 ## Files expected to change
 
@@ -24,8 +24,8 @@ Verify the installation of Playwright.
 
 ## Required behavior
 
-1. Confirm that Playwright is installed correctly.
-2. Execute a test script to ensure Playwright functions as expected in the current environment.
+1. Run the validation commands specified in the Playwright installation documentation.
+2. Capture the output and any error messages to ensure proper installation and functionality.
 
 ## Hard stops (stop and ask — do not proceed)
 
@@ -40,11 +40,12 @@ This task is NOT authorized to perform any of the following. If the work appears
 
 ## Validation plan
 
-- Document the results of the Playwright installation check and any test script results as evidence.
+- Verify that the Playwright installation is functional by running a sample test script.
+- Document any error messages or unexpected behavior to assess installation success.
 
 ## Rollback plan
 
-- N/A since this is a verification task with no changes made.
+- No rollback necessary as this task involves validation only.
 
 ## Closeout required (Cursor writes this into results/)
 
